@@ -1,0 +1,1 @@
+"""Collection of lightweight validation and safety checks applied to model outputs."""

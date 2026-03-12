@@ -1,43 +1,12 @@
-import pandas as pd
-import random
-from datetime import datetime, timedelta
+"""Thin wrapper that delegates to ``ai_incident_ops.generate_dataset``.
 
-machines = [
-    "Furnace 1",
-    "Furnace 2",
-    "Furnace 3",
-    "Conveyor A",
-    "Robot Cell 2",
-    "Press Machine 4"
-]
+The real logic lives inside the package so that test code can import and
+exercise it.  This file makes it convenient to call the script directly from
+source without installing.
+"""
 
-descriptions = [
-    "Operator noticed abnormal temperature spike",
-    "Burner valve failed to respond to PLC signal",
-    "Sensor returned intermittent readings",
-    "Robot stopped mid cycle",
-    "Motor vibration increased suddenly",
-    "Unexpected pressure drop detected"
-]
+from ai_incident_ops.generate_dataset import main
 
-severity_levels = ["low", "medium", "high"]
 
-rows = []
-
-for i in range(200):
-
-    incident = {
-        "incident_id": i,
-        "timestamp": datetime.now() - timedelta(minutes=random.randint(0,50000)),
-        "description": random.choice(descriptions),
-        "machine": random.choice(machines),
-        "severity": random.choice(severity_levels)
-    }
-
-    rows.append(incident)
-
-df = pd.DataFrame(rows)
-
-df.to_csv("data/incidents.csv", index=False)
-
-print("Dataset created")
+if __name__ == "__main__":
+    main()

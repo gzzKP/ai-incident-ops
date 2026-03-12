@@ -1,201 +1,501 @@
 incident_id,timestamp,description,machine,severity
-0,2026-02-21 08:40:12.200417,Motor vibration increased suddenly,Press Machine 4,medium
-1,2026-02-17 09:00:12.200435,Sensor returned intermittent readings,Furnace 1,low
-2,2026-02-07 08:18:12.200440,Burner valve failed to respond to PLC signal,Furnace 3,medium
-3,2026-02-22 09:05:12.200443,Sensor returned intermittent readings,Furnace 2,low
-4,2026-02-05 01:27:12.200446,Unexpected pressure drop detected,Furnace 2,low
-5,2026-02-24 17:50:12.200449,Robot stopped mid cycle,Furnace 1,medium
-6,2026-02-13 19:04:12.200451,Burner valve failed to respond to PLC signal,Furnace 3,medium
-7,2026-02-10 06:12:12.200454,Motor vibration increased suddenly,Conveyor A,medium
-8,2026-03-07 02:23:12.200456,Robot stopped mid cycle,Furnace 1,low
-9,2026-02-28 16:53:12.200458,Motor vibration increased suddenly,Furnace 2,high
-10,2026-02-23 16:10:12.200461,Robot stopped mid cycle,Furnace 2,high
-11,2026-03-08 01:05:12.200463,Unexpected pressure drop detected,Furnace 3,medium
-12,2026-03-01 06:57:12.200465,Robot stopped mid cycle,Conveyor A,high
-13,2026-02-13 05:43:12.200468,Unexpected pressure drop detected,Furnace 3,high
-14,2026-03-08 17:12:12.200470,Sensor returned intermittent readings,Furnace 2,high
-15,2026-02-28 12:15:12.200472,Operator noticed abnormal temperature spike,Press Machine 4,medium
-16,2026-02-09 06:17:12.200474,Robot stopped mid cycle,Furnace 2,medium
-17,2026-03-05 17:02:12.200477,Unexpected pressure drop detected,Conveyor A,medium
-18,2026-02-16 18:29:12.200479,Sensor returned intermittent readings,Press Machine 4,low
-19,2026-03-06 01:00:12.200481,Burner valve failed to respond to PLC signal,Furnace 2,medium
-20,2026-02-21 07:05:12.200483,Unexpected pressure drop detected,Furnace 3,medium
-21,2026-03-05 04:03:12.200486,Unexpected pressure drop detected,Furnace 2,medium
-22,2026-03-04 14:29:12.200488,Sensor returned intermittent readings,Press Machine 4,high
-23,2026-03-04 14:21:12.200490,Motor vibration increased suddenly,Robot Cell 2,medium
-24,2026-03-07 12:22:12.200492,Operator noticed abnormal temperature spike,Furnace 1,medium
-25,2026-02-06 05:16:12.200494,Sensor returned intermittent readings,Conveyor A,low
-26,2026-02-22 01:55:12.200496,Burner valve failed to respond to PLC signal,Furnace 2,high
-27,2026-02-21 13:41:12.200499,Motor vibration increased suddenly,Conveyor A,high
-28,2026-03-08 04:56:12.200501,Operator noticed abnormal temperature spike,Robot Cell 2,medium
-29,2026-02-04 17:04:12.200503,Robot stopped mid cycle,Robot Cell 2,low
-30,2026-02-02 04:26:12.200505,Burner valve failed to respond to PLC signal,Furnace 3,medium
-31,2026-02-11 11:41:12.200508,Robot stopped mid cycle,Furnace 1,low
-32,2026-02-21 18:39:12.200510,Motor vibration increased suddenly,Conveyor A,medium
-33,2026-02-12 22:02:12.200512,Burner valve failed to respond to PLC signal,Robot Cell 2,low
-34,2026-02-06 08:04:12.200514,Unexpected pressure drop detected,Furnace 1,medium
-35,2026-02-21 07:23:12.200517,Burner valve failed to respond to PLC signal,Conveyor A,medium
-36,2026-02-19 21:08:12.200519,Motor vibration increased suddenly,Press Machine 4,high
-37,2026-02-12 16:02:12.200521,Operator noticed abnormal temperature spike,Furnace 1,medium
-38,2026-02-08 23:59:12.200525,Operator noticed abnormal temperature spike,Conveyor A,medium
-39,2026-02-25 06:44:12.200528,Sensor returned intermittent readings,Robot Cell 2,high
-40,2026-02-10 03:47:12.200531,Robot stopped mid cycle,Furnace 3,medium
-41,2026-02-18 17:49:12.200533,Operator noticed abnormal temperature spike,Robot Cell 2,high
-42,2026-03-03 08:16:12.200536,Motor vibration increased suddenly,Press Machine 4,medium
-43,2026-02-09 08:35:12.200538,Burner valve failed to respond to PLC signal,Furnace 2,high
-44,2026-02-16 22:00:12.200540,Robot stopped mid cycle,Press Machine 4,medium
-45,2026-02-07 18:03:12.200543,Robot stopped mid cycle,Robot Cell 2,medium
-46,2026-02-08 18:37:12.200545,Motor vibration increased suddenly,Furnace 2,medium
-47,2026-03-04 00:40:12.200547,Motor vibration increased suddenly,Furnace 2,medium
-48,2026-02-24 04:04:12.200551,Motor vibration increased suddenly,Furnace 3,medium
-49,2026-03-05 13:36:12.200553,Operator noticed abnormal temperature spike,Robot Cell 2,low
-50,2026-02-13 11:38:12.200555,Unexpected pressure drop detected,Press Machine 4,low
-51,2026-02-17 04:26:12.200557,Sensor returned intermittent readings,Furnace 3,high
-52,2026-03-01 11:10:12.200559,Sensor returned intermittent readings,Furnace 3,medium
-53,2026-02-03 15:32:12.200562,Operator noticed abnormal temperature spike,Conveyor A,medium
-54,2026-02-10 19:29:12.200564,Unexpected pressure drop detected,Conveyor A,low
-55,2026-02-16 11:35:12.200566,Unexpected pressure drop detected,Robot Cell 2,medium
-56,2026-02-26 16:25:12.200568,Robot stopped mid cycle,Furnace 3,medium
-57,2026-02-09 01:55:12.200570,Sensor returned intermittent readings,Furnace 1,low
-58,2026-02-22 13:38:12.200573,Unexpected pressure drop detected,Furnace 2,medium
-59,2026-02-14 17:13:12.200575,Sensor returned intermittent readings,Conveyor A,medium
-60,2026-02-28 00:35:12.200577,Operator noticed abnormal temperature spike,Press Machine 4,low
-61,2026-02-02 08:54:12.200579,Robot stopped mid cycle,Press Machine 4,low
-62,2026-02-02 20:02:12.200581,Robot stopped mid cycle,Furnace 1,high
-63,2026-02-11 21:44:12.200584,Operator noticed abnormal temperature spike,Robot Cell 2,medium
-64,2026-03-02 00:22:12.200586,Sensor returned intermittent readings,Furnace 1,high
-65,2026-03-06 19:21:12.200588,Unexpected pressure drop detected,Press Machine 4,low
-66,2026-02-19 06:40:12.200590,Robot stopped mid cycle,Furnace 1,low
-67,2026-02-09 21:48:12.200593,Operator noticed abnormal temperature spike,Robot Cell 2,medium
-68,2026-02-13 13:38:12.200595,Burner valve failed to respond to PLC signal,Furnace 2,medium
-69,2026-02-21 13:41:12.200598,Robot stopped mid cycle,Press Machine 4,medium
-70,2026-02-19 07:54:12.200600,Operator noticed abnormal temperature spike,Conveyor A,high
-71,2026-02-14 12:50:12.200603,Burner valve failed to respond to PLC signal,Conveyor A,low
-72,2026-02-07 08:34:12.200605,Sensor returned intermittent readings,Furnace 1,high
-73,2026-03-02 00:34:12.200607,Unexpected pressure drop detected,Robot Cell 2,low
-74,2026-02-02 13:12:12.200609,Robot stopped mid cycle,Conveyor A,low
-75,2026-02-15 19:17:12.200611,Burner valve failed to respond to PLC signal,Conveyor A,low
-76,2026-02-10 13:56:12.200613,Burner valve failed to respond to PLC signal,Press Machine 4,low
-77,2026-02-13 02:51:12.200616,Unexpected pressure drop detected,Furnace 2,medium
-78,2026-03-05 18:57:12.200618,Unexpected pressure drop detected,Furnace 3,high
-79,2026-02-18 09:17:12.200621,Operator noticed abnormal temperature spike,Robot Cell 2,low
-80,2026-02-10 08:01:12.200623,Motor vibration increased suddenly,Furnace 2,high
-81,2026-03-07 12:15:12.200625,Burner valve failed to respond to PLC signal,Furnace 3,low
-82,2026-02-13 02:57:12.200627,Unexpected pressure drop detected,Press Machine 4,low
-83,2026-03-02 05:45:12.200629,Operator noticed abnormal temperature spike,Furnace 2,low
-84,2026-02-14 23:40:12.200632,Motor vibration increased suddenly,Furnace 2,low
-85,2026-02-28 12:51:12.200634,Sensor returned intermittent readings,Conveyor A,high
-86,2026-02-22 10:35:12.200636,Unexpected pressure drop detected,Press Machine 4,medium
-87,2026-03-04 20:48:12.200638,Burner valve failed to respond to PLC signal,Furnace 2,high
-88,2026-02-28 02:14:12.200640,Burner valve failed to respond to PLC signal,Robot Cell 2,medium
-89,2026-02-21 22:03:12.200643,Motor vibration increased suddenly,Robot Cell 2,high
-90,2026-02-10 19:47:12.200645,Motor vibration increased suddenly,Conveyor A,medium
-91,2026-02-28 20:58:12.200647,Sensor returned intermittent readings,Robot Cell 2,medium
-92,2026-02-22 10:11:12.200649,Motor vibration increased suddenly,Press Machine 4,low
-93,2026-02-09 05:05:12.200651,Robot stopped mid cycle,Furnace 1,medium
-94,2026-03-06 20:54:12.200654,Unexpected pressure drop detected,Press Machine 4,high
-95,2026-02-24 07:17:12.200656,Robot stopped mid cycle,Furnace 3,high
-96,2026-03-05 15:57:12.200658,Operator noticed abnormal temperature spike,Conveyor A,low
-97,2026-02-27 04:01:12.200660,Unexpected pressure drop detected,Press Machine 4,high
-98,2026-02-13 01:00:12.200662,Motor vibration increased suddenly,Furnace 3,medium
-99,2026-02-17 00:56:12.200664,Sensor returned intermittent readings,Furnace 1,medium
-100,2026-02-23 18:25:12.200666,Sensor returned intermittent readings,Robot Cell 2,low
-101,2026-02-17 13:31:12.200669,Robot stopped mid cycle,Conveyor A,medium
-102,2026-02-10 10:38:12.200672,Motor vibration increased suddenly,Conveyor A,medium
-103,2026-02-17 11:07:12.200675,Robot stopped mid cycle,Conveyor A,medium
-104,2026-02-27 14:29:12.200677,Burner valve failed to respond to PLC signal,Furnace 1,medium
-105,2026-02-16 12:12:12.200679,Operator noticed abnormal temperature spike,Robot Cell 2,medium
-106,2026-02-16 02:21:12.200681,Burner valve failed to respond to PLC signal,Furnace 3,medium
-107,2026-03-06 07:42:12.200683,Operator noticed abnormal temperature spike,Furnace 2,high
-108,2026-03-05 20:46:12.200685,Motor vibration increased suddenly,Furnace 1,high
-109,2026-02-21 11:12:12.200688,Unexpected pressure drop detected,Robot Cell 2,low
-110,2026-02-22 03:36:12.200690,Robot stopped mid cycle,Furnace 3,low
-111,2026-02-08 05:04:12.200692,Operator noticed abnormal temperature spike,Furnace 1,medium
-112,2026-02-14 17:21:12.200695,Motor vibration increased suddenly,Furnace 3,medium
-113,2026-02-20 01:06:12.200697,Operator noticed abnormal temperature spike,Furnace 2,low
-114,2026-03-02 13:43:12.200700,Sensor returned intermittent readings,Furnace 2,medium
-115,2026-02-28 05:06:12.200702,Robot stopped mid cycle,Press Machine 4,low
-116,2026-03-05 03:31:12.200704,Motor vibration increased suddenly,Furnace 2,low
-117,2026-02-15 06:05:12.200706,Burner valve failed to respond to PLC signal,Press Machine 4,high
-118,2026-02-20 00:04:12.200708,Robot stopped mid cycle,Conveyor A,low
-119,2026-02-15 01:44:12.200710,Burner valve failed to respond to PLC signal,Press Machine 4,medium
-120,2026-02-07 00:18:12.200713,Robot stopped mid cycle,Furnace 1,high
-121,2026-02-10 04:53:12.200715,Motor vibration increased suddenly,Press Machine 4,high
-122,2026-02-26 02:50:12.200718,Operator noticed abnormal temperature spike,Furnace 1,medium
-123,2026-02-14 20:52:12.200720,Burner valve failed to respond to PLC signal,Furnace 2,high
-124,2026-02-04 06:45:12.200722,Robot stopped mid cycle,Furnace 1,high
-125,2026-02-15 22:09:12.200724,Motor vibration increased suddenly,Robot Cell 2,medium
-126,2026-02-13 23:23:12.200726,Sensor returned intermittent readings,Press Machine 4,high
-127,2026-02-06 22:56:12.200729,Sensor returned intermittent readings,Robot Cell 2,medium
-128,2026-02-08 06:58:12.200731,Unexpected pressure drop detected,Press Machine 4,medium
-129,2026-03-07 22:50:12.200733,Motor vibration increased suddenly,Robot Cell 2,medium
-130,2026-02-03 00:16:12.200735,Burner valve failed to respond to PLC signal,Furnace 1,low
-131,2026-02-16 01:01:12.200737,Motor vibration increased suddenly,Furnace 3,low
-132,2026-03-07 10:13:12.200740,Sensor returned intermittent readings,Robot Cell 2,medium
-133,2026-02-08 05:01:12.200743,Sensor returned intermittent readings,Furnace 3,medium
-134,2026-02-11 21:01:12.200745,Motor vibration increased suddenly,Robot Cell 2,medium
-135,2026-02-12 18:09:12.200747,Robot stopped mid cycle,Press Machine 4,medium
-136,2026-02-11 00:22:12.200749,Sensor returned intermittent readings,Furnace 3,high
-137,2026-03-07 03:00:12.200752,Motor vibration increased suddenly,Conveyor A,high
-138,2026-02-09 00:41:12.200754,Robot stopped mid cycle,Furnace 3,high
-139,2026-02-28 04:40:12.200756,Sensor returned intermittent readings,Robot Cell 2,high
-140,2026-02-11 07:08:12.200758,Robot stopped mid cycle,Furnace 1,low
-141,2026-02-15 08:08:12.200760,Burner valve failed to respond to PLC signal,Furnace 1,medium
-142,2026-02-22 14:53:12.200762,Burner valve failed to respond to PLC signal,Conveyor A,medium
-143,2026-02-28 09:43:12.200764,Robot stopped mid cycle,Robot Cell 2,low
-144,2026-02-10 22:47:12.200767,Sensor returned intermittent readings,Furnace 2,medium
-145,2026-02-22 07:28:12.200769,Sensor returned intermittent readings,Furnace 3,low
-146,2026-02-09 09:30:12.200771,Robot stopped mid cycle,Press Machine 4,low
-147,2026-02-22 09:49:12.200773,Robot stopped mid cycle,Furnace 1,high
-148,2026-02-17 04:24:12.200775,Operator noticed abnormal temperature spike,Press Machine 4,low
-149,2026-03-07 04:44:12.200778,Burner valve failed to respond to PLC signal,Furnace 1,high
-150,2026-02-12 00:40:12.200780,Sensor returned intermittent readings,Robot Cell 2,medium
-151,2026-02-09 04:39:12.200782,Motor vibration increased suddenly,Furnace 2,medium
-152,2026-02-24 07:05:12.200784,Sensor returned intermittent readings,Furnace 3,high
-153,2026-02-11 13:16:12.200786,Motor vibration increased suddenly,Furnace 2,high
-154,2026-02-06 11:25:12.200788,Robot stopped mid cycle,Furnace 3,high
-155,2026-03-07 07:50:12.200790,Sensor returned intermittent readings,Robot Cell 2,medium
-156,2026-02-10 16:37:12.200792,Robot stopped mid cycle,Furnace 1,medium
-157,2026-02-24 10:11:12.200795,Operator noticed abnormal temperature spike,Conveyor A,high
-158,2026-02-11 04:18:12.200797,Sensor returned intermittent readings,Press Machine 4,low
-159,2026-02-24 06:20:12.200799,Burner valve failed to respond to PLC signal,Press Machine 4,high
-160,2026-02-06 06:30:12.200801,Robot stopped mid cycle,Furnace 3,low
-161,2026-02-13 14:47:12.200803,Burner valve failed to respond to PLC signal,Robot Cell 2,high
-162,2026-02-24 17:46:12.200805,Robot stopped mid cycle,Press Machine 4,high
-163,2026-02-12 18:30:12.200807,Burner valve failed to respond to PLC signal,Robot Cell 2,medium
-164,2026-02-07 21:25:12.200810,Unexpected pressure drop detected,Robot Cell 2,low
-165,2026-02-18 17:01:12.200813,Sensor returned intermittent readings,Press Machine 4,low
-166,2026-03-04 02:01:12.200815,Motor vibration increased suddenly,Press Machine 4,high
-167,2026-03-06 09:37:12.200817,Burner valve failed to respond to PLC signal,Furnace 1,low
-168,2026-02-22 02:43:12.200820,Robot stopped mid cycle,Press Machine 4,low
-169,2026-03-01 03:15:12.200822,Robot stopped mid cycle,Furnace 3,high
-170,2026-02-18 14:14:12.200824,Burner valve failed to respond to PLC signal,Conveyor A,medium
-171,2026-02-23 10:18:12.200826,Robot stopped mid cycle,Press Machine 4,medium
-172,2026-02-28 18:57:12.200828,Robot stopped mid cycle,Furnace 1,medium
-173,2026-02-18 17:58:12.200831,Operator noticed abnormal temperature spike,Furnace 2,low
-174,2026-02-04 14:13:12.200833,Robot stopped mid cycle,Furnace 1,high
-175,2026-03-02 15:47:12.200835,Sensor returned intermittent readings,Conveyor A,low
-176,2026-02-15 23:01:12.200841,Burner valve failed to respond to PLC signal,Robot Cell 2,low
-177,2026-02-21 22:29:12.200843,Robot stopped mid cycle,Furnace 1,medium
-178,2026-02-05 20:32:12.200845,Burner valve failed to respond to PLC signal,Press Machine 4,high
-179,2026-02-11 17:57:12.200847,Robot stopped mid cycle,Robot Cell 2,high
-180,2026-02-21 07:41:12.200850,Robot stopped mid cycle,Furnace 1,high
-181,2026-02-02 18:50:12.200852,Robot stopped mid cycle,Furnace 2,medium
-182,2026-02-11 20:45:12.200854,Operator noticed abnormal temperature spike,Furnace 1,low
-183,2026-02-24 23:38:12.200856,Robot stopped mid cycle,Press Machine 4,medium
-184,2026-02-05 01:07:12.200858,Motor vibration increased suddenly,Press Machine 4,low
-185,2026-03-08 03:31:12.200860,Operator noticed abnormal temperature spike,Furnace 2,low
-186,2026-03-03 07:27:12.200863,Unexpected pressure drop detected,Furnace 3,low
-187,2026-02-04 12:41:12.200865,Unexpected pressure drop detected,Conveyor A,high
-188,2026-03-05 13:38:12.200869,Sensor returned intermittent readings,Furnace 2,low
-189,2026-02-13 19:14:12.200871,Operator noticed abnormal temperature spike,Furnace 2,low
-190,2026-03-04 06:35:12.200873,Operator noticed abnormal temperature spike,Furnace 2,medium
-191,2026-02-12 05:05:12.200876,Unexpected pressure drop detected,Robot Cell 2,low
-192,2026-02-06 16:42:12.200878,Robot stopped mid cycle,Conveyor A,medium
-193,2026-03-03 00:03:12.200880,Sensor returned intermittent readings,Furnace 1,low
-194,2026-03-03 05:15:12.200882,Motor vibration increased suddenly,Press Machine 4,high
-195,2026-02-17 08:59:12.200884,Motor vibration increased suddenly,Press Machine 4,low
-196,2026-02-12 12:41:12.200888,Robot stopped mid cycle,Press Machine 4,high
-197,2026-02-14 11:23:12.200890,Robot stopped mid cycle,Furnace 3,low
-198,2026-02-19 21:34:12.200892,Motor vibration increased suddenly,Furnace 3,low
-199,2026-02-17 07:52:12.200894,Motor vibration increased suddenly,Robot Cell 2,low
+0,2026-02-04 12:12:26.150537,Operator noticed abnormal temperature spike,Furnace 2,low
+1,2026-02-14 01:13:26.150537,Motor vibration increased suddenly,Press Machine 4,low
+2,2026-02-21 12:12:26.150537,Unexpected pressure drop detected,Furnace 2,medium
+3,2026-03-08 12:03:26.150537,Sensor returned intermittent readings,Conveyor A,low
+4,2026-02-09 23:36:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,low
+5,2026-02-16 20:11:26.150537,Motor vibration increased suddenly,Robot Cell 2,low
+6,2026-02-06 15:50:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,high
+7,2026-03-03 08:48:26.150537,Robot stopped mid cycle,Press Machine 4,high
+8,2026-03-03 05:21:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,medium
+9,2026-02-05 03:38:26.150537,Unexpected pressure drop detected,Furnace 3,high
+10,2026-02-15 04:55:26.150537,Unexpected pressure drop detected,Furnace 2,low
+11,2026-02-14 17:52:26.150537,Sensor returned intermittent readings,Furnace 1,high
+12,2026-02-18 22:12:26.150537,Operator noticed abnormal temperature spike,Furnace 2,high
+13,2026-03-09 11:35:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,low
+14,2026-02-24 06:36:26.150537,Operator noticed abnormal temperature spike,Conveyor A,medium
+15,2026-02-20 13:41:26.150537,Motor vibration increased suddenly,Robot Cell 2,medium
+16,2026-02-07 23:08:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,low
+17,2026-03-10 04:12:26.150537,Operator noticed abnormal temperature spike,Furnace 1,high
+18,2026-02-18 05:29:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,high
+19,2026-03-07 21:46:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,low
+20,2026-03-02 00:11:26.150537,Motor vibration increased suddenly,Robot Cell 2,medium
+21,2026-02-12 12:00:26.150537,Motor vibration increased suddenly,Furnace 3,high
+22,2026-02-05 14:30:26.150537,Robot stopped mid cycle,Robot Cell 2,high
+23,2026-03-01 18:11:26.150537,Robot stopped mid cycle,Robot Cell 2,low
+24,2026-03-03 03:14:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,low
+25,2026-02-23 01:38:26.150537,Sensor returned intermittent readings,Furnace 2,high
+26,2026-02-20 12:06:26.150537,Sensor returned intermittent readings,Robot Cell 2,low
+27,2026-02-19 11:36:26.150537,Operator noticed abnormal temperature spike,Furnace 1,medium
+28,2026-02-08 13:11:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,medium
+29,2026-02-04 08:32:26.150537,Motor vibration increased suddenly,Conveyor A,high
+30,2026-02-25 14:11:26.150537,Motor vibration increased suddenly,Press Machine 4,high
+31,2026-03-03 11:15:26.150537,Sensor returned intermittent readings,Furnace 2,high
+32,2026-02-11 15:00:26.150537,Sensor returned intermittent readings,Press Machine 4,medium
+33,2026-02-16 12:17:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,low
+34,2026-02-12 03:12:26.150537,Sensor returned intermittent readings,Conveyor A,low
+35,2026-02-25 04:20:26.150537,Unexpected pressure drop detected,Conveyor A,medium
+36,2026-02-25 21:41:26.150537,Unexpected pressure drop detected,Furnace 2,low
+37,2026-03-09 01:37:26.150537,Sensor returned intermittent readings,Robot Cell 2,high
+38,2026-02-18 06:19:26.150537,Motor vibration increased suddenly,Conveyor A,high
+39,2026-02-20 19:33:26.150537,Unexpected pressure drop detected,Furnace 2,medium
+40,2026-02-21 18:04:26.150537,Motor vibration increased suddenly,Conveyor A,high
+41,2026-02-13 12:48:26.150537,Operator noticed abnormal temperature spike,Furnace 2,medium
+42,2026-02-11 17:55:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,medium
+43,2026-02-20 00:05:26.150537,Robot stopped mid cycle,Press Machine 4,low
+44,2026-02-07 04:54:26.150537,Sensor returned intermittent readings,Press Machine 4,high
+45,2026-02-25 16:52:26.150537,Robot stopped mid cycle,Press Machine 4,high
+46,2026-02-17 02:32:26.150537,Motor vibration increased suddenly,Furnace 1,medium
+47,2026-03-09 01:30:26.150537,Sensor returned intermittent readings,Press Machine 4,low
+48,2026-03-10 09:28:26.150537,Unexpected pressure drop detected,Press Machine 4,low
+49,2026-02-16 11:15:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,medium
+50,2026-03-01 20:41:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,medium
+51,2026-03-03 08:49:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,medium
+52,2026-03-07 01:55:26.150537,Robot stopped mid cycle,Robot Cell 2,low
+53,2026-02-17 05:57:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,high
+54,2026-02-04 21:36:26.150537,Unexpected pressure drop detected,Furnace 2,high
+55,2026-02-06 10:57:26.150537,Robot stopped mid cycle,Furnace 3,low
+56,2026-03-03 23:07:26.150537,Robot stopped mid cycle,Conveyor A,medium
+57,2026-02-16 13:14:26.150537,Unexpected pressure drop detected,Press Machine 4,high
+58,2026-02-04 15:44:26.150537,Motor vibration increased suddenly,Press Machine 4,high
+59,2026-02-10 00:06:26.150537,Motor vibration increased suddenly,Furnace 2,low
+60,2026-02-28 00:28:26.150537,Robot stopped mid cycle,Furnace 3,high
+61,2026-02-16 20:02:26.150537,Motor vibration increased suddenly,Furnace 1,low
+62,2026-02-19 04:57:26.150537,Unexpected pressure drop detected,Robot Cell 2,high
+63,2026-03-05 00:21:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,low
+64,2026-02-07 11:22:26.150537,Robot stopped mid cycle,Furnace 2,high
+65,2026-03-05 11:52:26.150537,Robot stopped mid cycle,Press Machine 4,medium
+66,2026-02-28 14:56:26.150537,Motor vibration increased suddenly,Furnace 2,medium
+67,2026-02-15 22:23:26.150537,Burner valve failed to respond to PLC signal,Furnace 3,high
+68,2026-02-05 08:24:26.150537,Motor vibration increased suddenly,Press Machine 4,high
+69,2026-02-13 08:36:26.150537,Operator noticed abnormal temperature spike,Conveyor A,medium
+70,2026-02-25 20:26:26.150537,Robot stopped mid cycle,Conveyor A,low
+71,2026-02-23 18:53:26.150537,Sensor returned intermittent readings,Furnace 3,high
+72,2026-03-08 04:16:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,high
+73,2026-02-19 07:52:26.150537,Motor vibration increased suddenly,Robot Cell 2,high
+74,2026-02-17 23:49:26.150537,Sensor returned intermittent readings,Conveyor A,low
+75,2026-02-28 07:38:26.150537,Robot stopped mid cycle,Furnace 1,high
+76,2026-02-20 20:53:26.150537,Unexpected pressure drop detected,Furnace 1,medium
+77,2026-02-15 11:47:26.150537,Operator noticed abnormal temperature spike,Furnace 3,high
+78,2026-03-07 14:31:26.150537,Motor vibration increased suddenly,Press Machine 4,low
+79,2026-02-08 04:12:26.150537,Burner valve failed to respond to PLC signal,Robot Cell 2,medium
+80,2026-02-21 05:32:26.150537,Robot stopped mid cycle,Furnace 1,low
+81,2026-03-05 16:45:26.150537,Sensor returned intermittent readings,Furnace 1,high
+82,2026-02-11 15:20:26.150537,Unexpected pressure drop detected,Robot Cell 2,high
+83,2026-02-19 19:42:26.150537,Robot stopped mid cycle,Furnace 3,low
+84,2026-03-05 20:14:26.150537,Unexpected pressure drop detected,Furnace 1,medium
+85,2026-02-15 15:06:26.150537,Unexpected pressure drop detected,Furnace 2,low
+86,2026-03-03 08:20:26.150537,Operator noticed abnormal temperature spike,Furnace 3,high
+87,2026-02-22 05:04:26.150537,Robot stopped mid cycle,Robot Cell 2,medium
+88,2026-02-28 22:41:26.150537,Robot stopped mid cycle,Furnace 1,low
+89,2026-02-15 10:55:26.150537,Unexpected pressure drop detected,Furnace 2,high
+90,2026-02-22 09:40:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,high
+91,2026-03-05 05:47:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,low
+92,2026-02-05 08:44:26.150537,Sensor returned intermittent readings,Furnace 2,low
+93,2026-03-09 08:42:26.150537,Sensor returned intermittent readings,Furnace 2,low
+94,2026-03-08 16:18:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,high
+95,2026-02-18 17:10:26.150537,Motor vibration increased suddenly,Furnace 1,high
+96,2026-02-28 11:38:26.150537,Sensor returned intermittent readings,Furnace 3,medium
+97,2026-02-07 12:22:26.150537,Robot stopped mid cycle,Furnace 2,low
+98,2026-02-26 22:10:26.150537,Robot stopped mid cycle,Robot Cell 2,high
+99,2026-02-27 18:12:26.150537,Unexpected pressure drop detected,Press Machine 4,low
+100,2026-02-18 14:14:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,medium
+101,2026-02-25 04:54:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,high
+102,2026-02-04 03:14:26.150537,Sensor returned intermittent readings,Furnace 3,medium
+103,2026-02-17 19:33:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,high
+104,2026-02-15 09:43:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,high
+105,2026-02-08 11:07:26.150537,Robot stopped mid cycle,Furnace 1,low
+106,2026-02-22 20:36:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,high
+107,2026-03-04 15:40:26.150537,Unexpected pressure drop detected,Press Machine 4,high
+108,2026-02-24 08:19:26.150537,Sensor returned intermittent readings,Furnace 1,medium
+109,2026-02-27 12:02:26.150537,Robot stopped mid cycle,Press Machine 4,medium
+110,2026-02-12 15:22:26.150537,Motor vibration increased suddenly,Press Machine 4,low
+111,2026-02-26 20:04:26.150537,Unexpected pressure drop detected,Robot Cell 2,medium
+112,2026-03-01 16:35:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,low
+113,2026-02-16 12:02:26.150537,Unexpected pressure drop detected,Furnace 3,medium
+114,2026-03-07 21:59:26.150537,Sensor returned intermittent readings,Furnace 3,high
+115,2026-02-05 15:37:26.150537,Sensor returned intermittent readings,Conveyor A,medium
+116,2026-03-05 01:29:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,medium
+117,2026-02-06 18:21:26.150537,Operator noticed abnormal temperature spike,Furnace 2,medium
+118,2026-03-01 08:54:26.150537,Robot stopped mid cycle,Conveyor A,high
+119,2026-02-17 02:40:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,high
+120,2026-03-05 18:49:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,high
+121,2026-03-10 15:25:26.150537,Motor vibration increased suddenly,Press Machine 4,high
+122,2026-02-11 04:45:26.150537,Motor vibration increased suddenly,Furnace 2,low
+123,2026-03-07 13:26:26.150537,Motor vibration increased suddenly,Furnace 1,low
+124,2026-02-20 05:37:26.150537,Sensor returned intermittent readings,Furnace 3,medium
+125,2026-02-18 10:35:26.150537,Robot stopped mid cycle,Robot Cell 2,high
+126,2026-03-10 04:02:26.150537,Sensor returned intermittent readings,Robot Cell 2,medium
+127,2026-02-26 20:26:26.150537,Motor vibration increased suddenly,Furnace 3,low
+128,2026-02-21 22:34:26.150537,Robot stopped mid cycle,Furnace 2,medium
+129,2026-02-11 22:00:26.150537,Operator noticed abnormal temperature spike,Furnace 3,high
+130,2026-02-04 07:47:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,medium
+131,2026-02-07 12:44:26.150537,Motor vibration increased suddenly,Furnace 1,low
+132,2026-03-09 13:39:26.150537,Unexpected pressure drop detected,Conveyor A,medium
+133,2026-03-08 06:29:26.150537,Robot stopped mid cycle,Robot Cell 2,medium
+134,2026-02-10 04:51:26.150537,Unexpected pressure drop detected,Conveyor A,medium
+135,2026-03-01 15:56:26.150537,Sensor returned intermittent readings,Robot Cell 2,medium
+136,2026-02-19 13:16:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,high
+137,2026-02-20 20:51:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,medium
+138,2026-02-20 22:18:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,low
+139,2026-02-19 20:56:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,medium
+140,2026-02-28 00:58:26.150537,Motor vibration increased suddenly,Robot Cell 2,low
+141,2026-03-09 15:23:26.150537,Operator noticed abnormal temperature spike,Conveyor A,medium
+142,2026-02-16 08:34:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,high
+143,2026-02-23 20:29:26.150537,Sensor returned intermittent readings,Furnace 1,high
+144,2026-02-14 23:20:26.150537,Unexpected pressure drop detected,Conveyor A,medium
+145,2026-03-05 22:37:26.150537,Sensor returned intermittent readings,Furnace 2,medium
+146,2026-02-12 11:36:26.150537,Unexpected pressure drop detected,Furnace 3,high
+147,2026-02-08 09:56:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,low
+148,2026-02-15 20:37:26.150537,Motor vibration increased suddenly,Press Machine 4,low
+149,2026-02-23 11:50:26.150537,Operator noticed abnormal temperature spike,Furnace 1,high
+150,2026-03-07 02:10:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,high
+151,2026-02-18 01:12:26.150537,Unexpected pressure drop detected,Furnace 2,low
+152,2026-02-05 14:43:26.150537,Unexpected pressure drop detected,Furnace 3,high
+153,2026-03-06 08:21:26.150537,Motor vibration increased suddenly,Conveyor A,medium
+154,2026-02-26 01:02:26.150537,Unexpected pressure drop detected,Furnace 2,low
+155,2026-03-09 16:00:26.150537,Unexpected pressure drop detected,Furnace 3,high
+156,2026-02-23 17:14:26.150537,Unexpected pressure drop detected,Furnace 3,medium
+157,2026-03-01 02:55:26.150537,Robot stopped mid cycle,Furnace 2,medium
+158,2026-02-24 06:47:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,high
+159,2026-03-07 10:32:26.150537,Motor vibration increased suddenly,Furnace 2,medium
+160,2026-02-25 18:53:26.150537,Motor vibration increased suddenly,Furnace 3,high
+161,2026-03-09 11:57:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,medium
+162,2026-02-05 10:23:26.150537,Sensor returned intermittent readings,Furnace 3,medium
+163,2026-02-19 12:41:26.150537,Motor vibration increased suddenly,Furnace 2,medium
+164,2026-02-20 02:59:26.150537,Motor vibration increased suddenly,Robot Cell 2,low
+165,2026-03-02 21:07:26.150537,Sensor returned intermittent readings,Conveyor A,high
+166,2026-02-11 17:47:26.150537,Motor vibration increased suddenly,Press Machine 4,high
+167,2026-02-07 11:55:26.150537,Operator noticed abnormal temperature spike,Furnace 3,medium
+168,2026-03-03 12:34:26.150537,Unexpected pressure drop detected,Conveyor A,medium
+169,2026-02-22 14:23:26.150537,Motor vibration increased suddenly,Conveyor A,low
+170,2026-03-04 18:46:26.150537,Robot stopped mid cycle,Robot Cell 2,medium
+171,2026-02-10 16:16:26.150537,Unexpected pressure drop detected,Furnace 2,high
+172,2026-03-04 07:47:26.150537,Robot stopped mid cycle,Furnace 2,medium
+173,2026-02-13 13:28:26.150537,Sensor returned intermittent readings,Conveyor A,medium
+174,2026-03-05 05:49:26.150537,Sensor returned intermittent readings,Press Machine 4,low
+175,2026-02-11 11:54:26.150537,Sensor returned intermittent readings,Furnace 3,low
+176,2026-02-15 10:31:26.150537,Unexpected pressure drop detected,Furnace 2,medium
+177,2026-02-24 06:20:26.150537,Operator noticed abnormal temperature spike,Furnace 1,medium
+178,2026-02-15 12:40:26.150537,Robot stopped mid cycle,Robot Cell 2,low
+179,2026-03-03 11:27:26.150537,Burner valve failed to respond to PLC signal,Robot Cell 2,medium
+180,2026-03-02 21:51:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,low
+181,2026-02-21 11:16:26.150537,Burner valve failed to respond to PLC signal,Robot Cell 2,medium
+182,2026-02-07 01:06:26.150537,Sensor returned intermittent readings,Press Machine 4,low
+183,2026-02-09 22:54:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,medium
+184,2026-02-06 14:24:26.150537,Sensor returned intermittent readings,Press Machine 4,high
+185,2026-02-22 20:18:26.150537,Robot stopped mid cycle,Furnace 2,high
+186,2026-03-05 20:25:26.150537,Motor vibration increased suddenly,Robot Cell 2,low
+187,2026-02-21 19:49:26.150537,Unexpected pressure drop detected,Furnace 1,medium
+188,2026-03-07 09:11:26.150537,Motor vibration increased suddenly,Furnace 2,low
+189,2026-02-09 16:06:26.150537,Motor vibration increased suddenly,Furnace 2,high
+190,2026-02-14 15:12:26.150537,Motor vibration increased suddenly,Furnace 2,high
+191,2026-02-08 23:11:26.150537,Unexpected pressure drop detected,Press Machine 4,high
+192,2026-03-03 12:22:26.150537,Sensor returned intermittent readings,Furnace 2,low
+193,2026-02-05 13:50:26.150537,Robot stopped mid cycle,Furnace 1,high
+194,2026-02-25 11:38:26.150537,Sensor returned intermittent readings,Press Machine 4,low
+195,2026-02-12 07:00:26.150537,Motor vibration increased suddenly,Press Machine 4,low
+196,2026-02-15 03:44:26.150537,Sensor returned intermittent readings,Furnace 1,low
+197,2026-02-04 21:38:26.150537,Unexpected pressure drop detected,Press Machine 4,low
+198,2026-03-03 08:26:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,high
+199,2026-03-10 09:19:26.150537,Unexpected pressure drop detected,Furnace 2,low
+200,2026-02-12 14:46:26.150537,Sensor returned intermittent readings,Press Machine 4,high
+201,2026-02-17 22:12:26.150537,Operator noticed abnormal temperature spike,Furnace 1,medium
+202,2026-03-02 16:24:26.150537,Operator noticed abnormal temperature spike,Furnace 3,high
+203,2026-02-23 22:53:26.150537,Motor vibration increased suddenly,Conveyor A,high
+204,2026-02-08 02:46:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,medium
+205,2026-02-13 01:22:26.150537,Unexpected pressure drop detected,Robot Cell 2,low
+206,2026-02-18 04:01:26.150537,Operator noticed abnormal temperature spike,Furnace 1,medium
+207,2026-02-24 08:35:26.150537,Sensor returned intermittent readings,Furnace 1,medium
+208,2026-02-11 07:09:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,high
+209,2026-02-23 01:55:26.150537,Motor vibration increased suddenly,Furnace 2,low
+210,2026-02-04 14:55:26.150537,Motor vibration increased suddenly,Conveyor A,high
+211,2026-02-16 11:31:26.150537,Sensor returned intermittent readings,Robot Cell 2,low
+212,2026-02-10 03:03:26.150537,Robot stopped mid cycle,Press Machine 4,low
+213,2026-02-06 08:37:26.150537,Unexpected pressure drop detected,Furnace 3,medium
+214,2026-02-18 12:10:26.150537,Robot stopped mid cycle,Press Machine 4,medium
+215,2026-03-04 10:20:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,high
+216,2026-02-05 08:38:26.150537,Unexpected pressure drop detected,Furnace 3,low
+217,2026-02-18 21:56:26.150537,Robot stopped mid cycle,Furnace 2,medium
+218,2026-02-27 20:07:26.150537,Robot stopped mid cycle,Furnace 1,medium
+219,2026-02-07 15:54:26.150537,Robot stopped mid cycle,Furnace 2,medium
+220,2026-03-07 18:05:26.150537,Unexpected pressure drop detected,Conveyor A,high
+221,2026-02-10 20:36:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,low
+222,2026-02-16 18:39:26.150537,Burner valve failed to respond to PLC signal,Robot Cell 2,medium
+223,2026-03-10 16:02:26.150537,Robot stopped mid cycle,Furnace 1,medium
+224,2026-02-28 19:27:26.150537,Sensor returned intermittent readings,Furnace 1,low
+225,2026-02-04 07:28:26.150537,Operator noticed abnormal temperature spike,Conveyor A,medium
+226,2026-02-13 21:59:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,high
+227,2026-03-05 11:56:26.150537,Unexpected pressure drop detected,Furnace 1,medium
+228,2026-02-11 15:27:26.150537,Sensor returned intermittent readings,Robot Cell 2,high
+229,2026-02-21 19:26:26.150537,Burner valve failed to respond to PLC signal,Furnace 3,medium
+230,2026-03-07 12:45:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,high
+231,2026-02-11 16:24:26.150537,Sensor returned intermittent readings,Robot Cell 2,medium
+232,2026-02-18 01:57:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,low
+233,2026-03-10 04:27:26.150537,Unexpected pressure drop detected,Conveyor A,low
+234,2026-02-05 09:05:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,low
+235,2026-03-05 16:18:26.150537,Motor vibration increased suddenly,Furnace 2,low
+236,2026-02-23 14:49:26.150537,Unexpected pressure drop detected,Furnace 3,high
+237,2026-02-06 04:18:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,low
+238,2026-02-25 07:17:26.150537,Sensor returned intermittent readings,Press Machine 4,medium
+239,2026-03-01 23:48:26.150537,Motor vibration increased suddenly,Furnace 2,medium
+240,2026-03-03 13:00:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,medium
+241,2026-02-27 15:21:26.150537,Burner valve failed to respond to PLC signal,Furnace 3,medium
+242,2026-02-09 02:30:26.150537,Motor vibration increased suddenly,Furnace 2,high
+243,2026-03-07 09:47:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,low
+244,2026-02-15 19:34:26.150537,Motor vibration increased suddenly,Furnace 3,high
+245,2026-02-22 16:09:26.150537,Motor vibration increased suddenly,Conveyor A,medium
+246,2026-02-22 23:31:26.150537,Motor vibration increased suddenly,Robot Cell 2,low
+247,2026-03-07 01:48:26.150537,Sensor returned intermittent readings,Furnace 2,medium
+248,2026-02-17 04:53:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,low
+249,2026-02-10 12:31:26.150537,Unexpected pressure drop detected,Conveyor A,low
+250,2026-02-12 19:23:26.150537,Burner valve failed to respond to PLC signal,Robot Cell 2,medium
+251,2026-03-03 05:21:26.150537,Sensor returned intermittent readings,Furnace 3,medium
+252,2026-02-08 09:00:26.150537,Sensor returned intermittent readings,Furnace 2,medium
+253,2026-02-25 17:13:26.150537,Sensor returned intermittent readings,Press Machine 4,medium
+254,2026-02-09 03:57:26.150537,Sensor returned intermittent readings,Robot Cell 2,high
+255,2026-02-05 02:34:26.150537,Unexpected pressure drop detected,Furnace 2,low
+256,2026-02-09 13:09:26.150537,Unexpected pressure drop detected,Furnace 2,medium
+257,2026-02-23 03:08:26.150537,Sensor returned intermittent readings,Robot Cell 2,high
+258,2026-02-16 10:07:26.150537,Motor vibration increased suddenly,Furnace 3,low
+259,2026-03-05 07:37:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,medium
+260,2026-02-26 02:49:26.150537,Robot stopped mid cycle,Conveyor A,medium
+261,2026-02-17 02:04:26.150537,Unexpected pressure drop detected,Press Machine 4,high
+262,2026-02-04 16:44:26.150537,Sensor returned intermittent readings,Conveyor A,medium
+263,2026-02-20 23:30:26.150537,Robot stopped mid cycle,Furnace 1,low
+264,2026-02-25 23:21:26.150537,Unexpected pressure drop detected,Furnace 2,high
+265,2026-03-06 03:43:26.150537,Motor vibration increased suddenly,Conveyor A,medium
+266,2026-02-28 11:12:26.150537,Motor vibration increased suddenly,Conveyor A,high
+267,2026-02-23 15:58:26.150537,Motor vibration increased suddenly,Furnace 1,medium
+268,2026-02-22 10:20:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,medium
+269,2026-03-08 20:01:26.150537,Operator noticed abnormal temperature spike,Furnace 2,medium
+270,2026-02-15 03:49:26.150537,Unexpected pressure drop detected,Furnace 3,high
+271,2026-02-27 15:37:26.150537,Motor vibration increased suddenly,Furnace 1,medium
+272,2026-02-13 08:38:26.150537,Operator noticed abnormal temperature spike,Furnace 3,low
+273,2026-02-13 23:50:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,medium
+274,2026-03-07 16:18:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,medium
+275,2026-03-02 02:30:26.150537,Robot stopped mid cycle,Conveyor A,high
+276,2026-02-24 13:05:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,medium
+277,2026-02-25 05:53:26.150537,Sensor returned intermittent readings,Furnace 3,medium
+278,2026-03-06 12:49:26.150537,Robot stopped mid cycle,Robot Cell 2,high
+279,2026-02-24 03:32:26.150537,Operator noticed abnormal temperature spike,Furnace 3,medium
+280,2026-02-05 13:25:26.150537,Sensor returned intermittent readings,Furnace 3,high
+281,2026-02-06 21:19:26.150537,Robot stopped mid cycle,Conveyor A,high
+282,2026-02-04 18:44:26.150537,Operator noticed abnormal temperature spike,Furnace 3,low
+283,2026-02-22 02:39:26.150537,Unexpected pressure drop detected,Furnace 1,medium
+284,2026-02-26 02:30:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,low
+285,2026-03-02 13:08:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,medium
+286,2026-02-22 03:32:26.150537,Unexpected pressure drop detected,Conveyor A,low
+287,2026-02-04 08:15:26.150537,Sensor returned intermittent readings,Furnace 1,low
+288,2026-02-20 02:11:26.150537,Motor vibration increased suddenly,Conveyor A,low
+289,2026-02-26 21:20:26.150537,Robot stopped mid cycle,Furnace 3,high
+290,2026-02-10 01:05:26.150537,Sensor returned intermittent readings,Furnace 3,low
+291,2026-02-10 20:00:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,low
+292,2026-02-05 23:22:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,low
+293,2026-02-21 06:31:26.150537,Sensor returned intermittent readings,Robot Cell 2,medium
+294,2026-03-03 10:12:26.150537,Motor vibration increased suddenly,Press Machine 4,medium
+295,2026-02-25 03:31:26.150537,Robot stopped mid cycle,Press Machine 4,high
+296,2026-02-04 11:17:26.150537,Sensor returned intermittent readings,Conveyor A,medium
+297,2026-02-09 20:29:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,medium
+298,2026-03-01 20:16:26.150537,Unexpected pressure drop detected,Furnace 1,medium
+299,2026-02-14 23:17:26.150537,Unexpected pressure drop detected,Furnace 1,medium
+300,2026-02-23 14:09:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,high
+301,2026-02-20 12:09:26.150537,Sensor returned intermittent readings,Furnace 3,medium
+302,2026-02-21 13:02:26.150537,Operator noticed abnormal temperature spike,Furnace 2,low
+303,2026-02-28 11:56:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,low
+304,2026-03-02 03:30:26.150537,Unexpected pressure drop detected,Furnace 3,low
+305,2026-03-07 11:24:26.150537,Robot stopped mid cycle,Robot Cell 2,high
+306,2026-02-27 23:34:26.150537,Robot stopped mid cycle,Furnace 3,high
+307,2026-03-06 21:04:26.150537,Operator noticed abnormal temperature spike,Conveyor A,high
+308,2026-02-16 08:05:26.150537,Robot stopped mid cycle,Furnace 1,low
+309,2026-02-26 01:06:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,high
+310,2026-02-23 11:25:26.150537,Motor vibration increased suddenly,Furnace 3,low
+311,2026-02-17 02:32:26.150537,Unexpected pressure drop detected,Furnace 1,low
+312,2026-02-13 17:48:26.150537,Motor vibration increased suddenly,Press Machine 4,medium
+313,2026-02-26 07:34:26.150537,Sensor returned intermittent readings,Conveyor A,high
+314,2026-02-10 11:27:26.150537,Unexpected pressure drop detected,Furnace 2,low
+315,2026-02-09 17:21:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,low
+316,2026-02-17 01:02:26.150537,Motor vibration increased suddenly,Conveyor A,low
+317,2026-02-10 14:49:26.150537,Burner valve failed to respond to PLC signal,Robot Cell 2,high
+318,2026-02-05 13:50:26.150537,Unexpected pressure drop detected,Furnace 1,low
+319,2026-02-05 17:37:26.150537,Motor vibration increased suddenly,Press Machine 4,high
+320,2026-02-28 07:11:26.150537,Operator noticed abnormal temperature spike,Furnace 3,high
+321,2026-02-28 18:26:26.150537,Sensor returned intermittent readings,Press Machine 4,low
+322,2026-02-25 17:41:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,medium
+323,2026-02-21 03:49:26.150537,Robot stopped mid cycle,Press Machine 4,high
+324,2026-02-24 08:31:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,medium
+325,2026-02-19 05:44:26.150537,Sensor returned intermittent readings,Conveyor A,medium
+326,2026-02-26 17:51:26.150537,Unexpected pressure drop detected,Press Machine 4,low
+327,2026-03-01 18:06:26.150537,Burner valve failed to respond to PLC signal,Robot Cell 2,low
+328,2026-03-09 09:04:26.150537,Burner valve failed to respond to PLC signal,Furnace 3,medium
+329,2026-02-26 14:56:26.150537,Sensor returned intermittent readings,Conveyor A,low
+330,2026-02-28 15:47:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,low
+331,2026-02-15 00:35:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,high
+332,2026-02-27 20:49:26.150537,Motor vibration increased suddenly,Robot Cell 2,low
+333,2026-02-09 01:49:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,medium
+334,2026-03-02 08:23:26.150537,Operator noticed abnormal temperature spike,Furnace 2,low
+335,2026-03-09 05:08:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,medium
+336,2026-02-26 17:04:26.150537,Motor vibration increased suddenly,Furnace 3,low
+337,2026-02-27 12:46:26.150537,Sensor returned intermittent readings,Furnace 1,high
+338,2026-02-23 11:44:26.150537,Motor vibration increased suddenly,Conveyor A,low
+339,2026-03-03 21:59:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,medium
+340,2026-02-26 21:53:26.150537,Operator noticed abnormal temperature spike,Furnace 1,medium
+341,2026-02-23 02:27:26.150537,Robot stopped mid cycle,Robot Cell 2,high
+342,2026-03-07 22:29:26.150537,Robot stopped mid cycle,Press Machine 4,low
+343,2026-02-23 04:29:26.150537,Robot stopped mid cycle,Furnace 1,high
+344,2026-02-04 16:36:26.150537,Robot stopped mid cycle,Press Machine 4,medium
+345,2026-02-23 22:57:26.150537,Motor vibration increased suddenly,Robot Cell 2,medium
+346,2026-02-06 02:01:26.150537,Robot stopped mid cycle,Furnace 3,medium
+347,2026-02-25 14:38:26.150537,Sensor returned intermittent readings,Robot Cell 2,low
+348,2026-02-20 12:21:26.150537,Sensor returned intermittent readings,Conveyor A,low
+349,2026-02-06 04:13:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,medium
+350,2026-03-06 16:18:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,medium
+351,2026-02-13 22:32:26.150537,Unexpected pressure drop detected,Press Machine 4,low
+352,2026-02-15 17:36:26.150537,Burner valve failed to respond to PLC signal,Furnace 3,low
+353,2026-03-04 17:07:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,low
+354,2026-02-09 00:53:26.150537,Motor vibration increased suddenly,Conveyor A,high
+355,2026-02-23 16:27:26.150537,Sensor returned intermittent readings,Robot Cell 2,medium
+356,2026-03-05 07:28:26.150537,Motor vibration increased suddenly,Furnace 1,high
+357,2026-03-10 08:57:26.150537,Robot stopped mid cycle,Furnace 3,medium
+358,2026-02-08 10:15:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,low
+359,2026-02-28 23:10:26.150537,Motor vibration increased suddenly,Furnace 1,medium
+360,2026-02-27 03:27:26.150537,Motor vibration increased suddenly,Furnace 3,high
+361,2026-02-07 23:41:26.150537,Robot stopped mid cycle,Press Machine 4,high
+362,2026-03-01 17:45:26.150537,Robot stopped mid cycle,Furnace 2,medium
+363,2026-02-20 11:57:26.150537,Burner valve failed to respond to PLC signal,Furnace 3,high
+364,2026-03-02 19:33:26.150537,Motor vibration increased suddenly,Furnace 1,high
+365,2026-02-21 02:44:26.150537,Unexpected pressure drop detected,Conveyor A,medium
+366,2026-03-01 05:14:26.150537,Motor vibration increased suddenly,Furnace 3,medium
+367,2026-02-10 04:57:26.150537,Robot stopped mid cycle,Furnace 2,high
+368,2026-02-17 20:40:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,medium
+369,2026-02-18 13:55:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,medium
+370,2026-02-07 23:33:26.150537,Unexpected pressure drop detected,Furnace 2,low
+371,2026-02-21 01:21:26.150537,Operator noticed abnormal temperature spike,Furnace 3,low
+372,2026-02-07 21:12:26.150537,Burner valve failed to respond to PLC signal,Robot Cell 2,medium
+373,2026-03-10 04:08:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,high
+374,2026-03-06 20:38:26.150537,Burner valve failed to respond to PLC signal,Furnace 3,low
+375,2026-03-01 14:10:26.150537,Operator noticed abnormal temperature spike,Conveyor A,low
+376,2026-02-09 08:06:26.150537,Robot stopped mid cycle,Robot Cell 2,medium
+377,2026-02-21 16:06:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,high
+378,2026-02-12 23:52:26.150537,Sensor returned intermittent readings,Press Machine 4,medium
+379,2026-02-26 23:41:26.150537,Motor vibration increased suddenly,Furnace 2,medium
+380,2026-02-10 01:55:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,medium
+381,2026-02-25 01:06:26.150537,Robot stopped mid cycle,Press Machine 4,high
+382,2026-03-06 13:10:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,high
+383,2026-02-17 15:02:26.150537,Unexpected pressure drop detected,Furnace 3,low
+384,2026-02-22 04:27:26.150537,Robot stopped mid cycle,Furnace 1,medium
+385,2026-03-06 23:47:26.150537,Robot stopped mid cycle,Robot Cell 2,low
+386,2026-03-09 22:40:26.150537,Operator noticed abnormal temperature spike,Conveyor A,low
+387,2026-02-15 09:03:26.150537,Unexpected pressure drop detected,Conveyor A,high
+388,2026-02-11 22:42:26.150537,Unexpected pressure drop detected,Robot Cell 2,medium
+389,2026-02-04 03:51:26.150537,Sensor returned intermittent readings,Furnace 2,medium
+390,2026-03-04 06:07:26.150537,Operator noticed abnormal temperature spike,Furnace 1,high
+391,2026-03-02 18:31:26.150537,Robot stopped mid cycle,Robot Cell 2,low
+392,2026-02-06 18:13:26.150537,Robot stopped mid cycle,Robot Cell 2,medium
+393,2026-03-10 04:29:26.150537,Operator noticed abnormal temperature spike,Furnace 3,medium
+394,2026-02-27 16:52:26.150537,Motor vibration increased suddenly,Furnace 1,low
+395,2026-02-09 13:29:26.150537,Operator noticed abnormal temperature spike,Conveyor A,medium
+396,2026-02-13 21:25:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,medium
+397,2026-03-02 03:05:26.150537,Unexpected pressure drop detected,Furnace 2,low
+398,2026-02-10 21:08:26.150537,Operator noticed abnormal temperature spike,Conveyor A,medium
+399,2026-03-03 09:51:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,low
+400,2026-03-04 09:43:26.150537,Robot stopped mid cycle,Furnace 2,medium
+401,2026-02-07 05:41:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,low
+402,2026-02-24 10:39:26.150537,Operator noticed abnormal temperature spike,Furnace 2,medium
+403,2026-02-11 09:27:26.150537,Motor vibration increased suddenly,Conveyor A,medium
+404,2026-02-15 10:26:26.150537,Unexpected pressure drop detected,Furnace 1,medium
+405,2026-03-10 18:31:26.150537,Motor vibration increased suddenly,Furnace 1,low
+406,2026-03-05 23:20:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,high
+407,2026-02-24 01:18:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,medium
+408,2026-02-17 02:52:26.150537,Operator noticed abnormal temperature spike,Furnace 1,high
+409,2026-02-18 10:17:26.150537,Motor vibration increased suddenly,Furnace 2,medium
+410,2026-02-28 22:49:26.150537,Robot stopped mid cycle,Press Machine 4,medium
+411,2026-02-22 12:43:26.150537,Sensor returned intermittent readings,Furnace 3,low
+412,2026-03-02 05:54:26.150537,Robot stopped mid cycle,Furnace 1,high
+413,2026-02-15 21:06:26.150537,Sensor returned intermittent readings,Furnace 3,low
+414,2026-02-23 18:29:26.150537,Robot stopped mid cycle,Press Machine 4,low
+415,2026-02-25 21:27:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,medium
+416,2026-02-07 02:14:26.150537,Unexpected pressure drop detected,Press Machine 4,high
+417,2026-03-04 05:56:26.150537,Operator noticed abnormal temperature spike,Furnace 1,low
+418,2026-02-25 19:52:26.150537,Sensor returned intermittent readings,Furnace 1,low
+419,2026-02-25 07:50:26.150537,Operator noticed abnormal temperature spike,Furnace 1,medium
+420,2026-03-09 08:09:26.150537,Unexpected pressure drop detected,Furnace 3,medium
+421,2026-02-08 15:56:26.150537,Robot stopped mid cycle,Conveyor A,high
+422,2026-02-28 11:41:26.150537,Motor vibration increased suddenly,Furnace 2,low
+423,2026-03-07 15:35:26.150537,Unexpected pressure drop detected,Furnace 3,high
+424,2026-03-02 16:51:26.150537,Operator noticed abnormal temperature spike,Furnace 3,low
+425,2026-03-05 02:21:26.150537,Unexpected pressure drop detected,Furnace 2,high
+426,2026-02-08 18:44:26.150537,Sensor returned intermittent readings,Furnace 3,medium
+427,2026-02-23 01:47:26.150537,Unexpected pressure drop detected,Press Machine 4,high
+428,2026-02-19 05:19:26.150537,Unexpected pressure drop detected,Furnace 2,low
+429,2026-02-10 14:51:26.150537,Unexpected pressure drop detected,Press Machine 4,low
+430,2026-02-05 04:16:26.150537,Operator noticed abnormal temperature spike,Furnace 1,high
+431,2026-02-19 01:00:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,low
+432,2026-02-16 04:49:26.150537,Unexpected pressure drop detected,Furnace 1,high
+433,2026-02-19 00:21:26.150537,Sensor returned intermittent readings,Press Machine 4,low
+434,2026-03-08 06:54:26.150537,Sensor returned intermittent readings,Furnace 3,high
+435,2026-02-18 21:31:26.150537,Robot stopped mid cycle,Furnace 1,high
+436,2026-02-15 21:57:26.150537,Operator noticed abnormal temperature spike,Conveyor A,medium
+437,2026-02-11 12:12:26.150537,Motor vibration increased suddenly,Robot Cell 2,high
+438,2026-02-28 13:16:26.150537,Unexpected pressure drop detected,Furnace 3,high
+439,2026-02-06 13:12:26.150537,Burner valve failed to respond to PLC signal,Robot Cell 2,low
+440,2026-02-17 09:54:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,medium
+441,2026-03-04 13:41:26.150537,Sensor returned intermittent readings,Conveyor A,low
+442,2026-02-20 22:20:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,low
+443,2026-02-19 16:12:26.150537,Sensor returned intermittent readings,Furnace 3,medium
+444,2026-02-08 13:02:26.150537,Burner valve failed to respond to PLC signal,Robot Cell 2,high
+445,2026-02-22 21:55:26.150537,Motor vibration increased suddenly,Conveyor A,medium
+446,2026-02-13 06:00:26.150537,Robot stopped mid cycle,Press Machine 4,low
+447,2026-02-24 21:29:26.150537,Unexpected pressure drop detected,Furnace 2,high
+448,2026-03-01 06:21:26.150537,Motor vibration increased suddenly,Furnace 1,low
+449,2026-02-14 00:37:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,low
+450,2026-02-24 08:48:26.150537,Motor vibration increased suddenly,Press Machine 4,medium
+451,2026-02-09 12:50:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,low
+452,2026-03-10 00:06:26.150537,Robot stopped mid cycle,Furnace 3,low
+453,2026-02-06 18:55:26.150537,Sensor returned intermittent readings,Robot Cell 2,low
+454,2026-02-16 20:21:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,high
+455,2026-02-28 12:38:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,medium
+456,2026-02-21 17:13:26.150537,Operator noticed abnormal temperature spike,Furnace 3,medium
+457,2026-02-09 10:59:26.150537,Unexpected pressure drop detected,Furnace 2,low
+458,2026-03-07 12:02:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,low
+459,2026-02-06 19:21:26.150537,Motor vibration increased suddenly,Furnace 3,low
+460,2026-03-05 20:44:26.150537,Operator noticed abnormal temperature spike,Furnace 2,high
+461,2026-02-27 17:43:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,medium
+462,2026-02-05 21:09:26.150537,Robot stopped mid cycle,Press Machine 4,medium
+463,2026-02-04 03:17:26.150537,Sensor returned intermittent readings,Furnace 1,medium
+464,2026-02-07 07:53:26.150537,Sensor returned intermittent readings,Furnace 1,low
+465,2026-03-01 11:00:26.150537,Burner valve failed to respond to PLC signal,Furnace 1,medium
+466,2026-02-17 18:20:26.150537,Sensor returned intermittent readings,Robot Cell 2,medium
+467,2026-02-19 18:37:26.150537,Sensor returned intermittent readings,Furnace 3,low
+468,2026-02-20 06:56:26.150537,Unexpected pressure drop detected,Furnace 2,medium
+469,2026-02-18 12:29:26.150537,Robot stopped mid cycle,Conveyor A,high
+470,2026-03-06 09:03:26.150537,Operator noticed abnormal temperature spike,Furnace 3,high
+471,2026-02-16 05:29:26.150537,Sensor returned intermittent readings,Press Machine 4,high
+472,2026-02-26 03:49:26.150537,Burner valve failed to respond to PLC signal,Robot Cell 2,low
+473,2026-02-10 00:40:26.150537,Sensor returned intermittent readings,Furnace 1,high
+474,2026-02-27 07:02:26.150537,Sensor returned intermittent readings,Furnace 1,high
+475,2026-03-05 01:46:26.150537,Motor vibration increased suddenly,Press Machine 4,medium
+476,2026-02-24 18:35:26.150537,Operator noticed abnormal temperature spike,Robot Cell 2,medium
+477,2026-02-07 20:18:26.150537,Sensor returned intermittent readings,Furnace 3,medium
+478,2026-02-25 03:11:26.150537,Unexpected pressure drop detected,Furnace 2,medium
+479,2026-02-23 09:49:26.150537,Motor vibration increased suddenly,Furnace 3,medium
+480,2026-03-09 05:12:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,high
+481,2026-02-22 04:30:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,medium
+482,2026-03-01 22:49:26.150537,Robot stopped mid cycle,Furnace 3,medium
+483,2026-02-27 13:22:26.150537,Operator noticed abnormal temperature spike,Furnace 2,medium
+484,2026-03-07 00:16:26.150537,Operator noticed abnormal temperature spike,Conveyor A,medium
+485,2026-03-04 18:48:26.150537,Robot stopped mid cycle,Furnace 3,medium
+486,2026-02-06 14:13:26.150537,Motor vibration increased suddenly,Press Machine 4,low
+487,2026-02-05 11:45:26.150537,Robot stopped mid cycle,Robot Cell 2,medium
+488,2026-02-21 01:41:26.150537,Sensor returned intermittent readings,Furnace 3,high
+489,2026-02-09 02:25:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,low
+490,2026-02-06 03:46:26.150537,Robot stopped mid cycle,Conveyor A,medium
+491,2026-03-05 22:55:26.150537,Burner valve failed to respond to PLC signal,Press Machine 4,low
+492,2026-02-18 02:11:26.150537,Burner valve failed to respond to PLC signal,Furnace 2,high
+493,2026-02-15 01:08:26.150537,Operator noticed abnormal temperature spike,Furnace 3,medium
+494,2026-02-16 03:07:26.150537,Robot stopped mid cycle,Furnace 1,low
+495,2026-02-27 17:06:26.150537,Unexpected pressure drop detected,Furnace 1,low
+496,2026-03-08 07:43:26.150537,Operator noticed abnormal temperature spike,Press Machine 4,medium
+497,2026-02-13 05:17:26.150537,Burner valve failed to respond to PLC signal,Conveyor A,medium
+498,2026-03-02 12:18:26.150537,Unexpected pressure drop detected,Press Machine 4,medium
+499,2026-02-17 19:52:26.150537,Robot stopped mid cycle,Furnace 1,high

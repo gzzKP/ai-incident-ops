@@ -1,15 +1,28 @@
+"""Streamlit dashboard displaying the results of the incident pipeline.
+
+The app reads from the SQLite database created by ``run_pipeline.py`` and
+renders a handful of simple charts and tables.
+"""
+
 import streamlit as st
 import sqlite3
 import pandas as pd
+
+from ai_incident_ops.config import DB_FILE
+
 
 st.set_page_config(page_title="AI Incident Ops Dashboard", layout="wide")
 
 st.title("AI Incident Analysis Dashboard")
 
 # Connect to database
-conn = sqlite3.connect("incidents.db")
+conn = sqlite3.connect(str(DB_FILE))
 
-df = pd.read_sql_query("SELECT * FROM results", conn)
+try:
+    df = pd.read_sql_query("SELECT * FROM results", conn)
+except Exception:
+    st.error(f"Unable to query database at {DB_FILE}. Does it exist?")
+    st.stop()
 
 if df.empty:
     st.warning("No results yet. Run the pipeline first.")
